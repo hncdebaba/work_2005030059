@@ -1,0 +1,9 @@
+<launch>
+  <!-- 附加题：同时启动两个 turtlesim 实例，使用不同命名空间 -->
+  <group ns="sim1">
+    <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen"/>
+  </group>
+  <group ns="sim2">
+    <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen"/>
+  </group>
+</launch>
