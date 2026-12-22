@@ -1,0 +1,6 @@
+frame: map
+points:
+- name: parking_a1
+  x: 7.5
+  y: 4.5
+  yaw: 28.61
